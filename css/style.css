@@ -1183,3 +1183,90 @@ footer .foot-right p {
     font-size: 30px;
   }
 }
+
+/* Home: partnership intro above sample cards */
+.partner-intro {
+  padding: 20px 48px 32px;
+  max-width: 1240px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.partner-intro h2 {
+  font-size: 44px;
+  font-weight: 300;
+  color: var(--everglade);
+  letter-spacing: -0.88px;
+  margin-bottom: 10px;
+}
+
+.partner-intro p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--corduroy);
+  max-width: 640px;
+}
+
+/* Supported by band */
+.supporters {
+  border-top: 1px solid var(--gray-nurse);
+  background: #F5F8F3;
+  padding: 44px 48px;
+  width: 100%;
+}
+
+.supporters-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+
+.supporters-inner .panel-tag {
+  margin-bottom: 0;
+}
+
+.supporter-logos {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+
+.supporter-logos img {
+  height: 40px;
+  width: auto;
+  filter: grayscale(100%);
+  opacity: 0.75;
+  transition: filter 0.2s, opacity 0.2s;
+}
+
+.supporter-logos img:hover {
+  filter: none;
+  opacity: 1;
+}
+
+.supporter-wordmark {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: var(--mantle);
+}
+
+@media (max-width: 768px) {
+  .partner-intro {
+    padding: 10px 24px 24px;
+  }
+  .partner-intro h2 {
+    font-size: 34px;
+  }
+  .supporters {
+    padding: 32px 24px;
+  }
+  .supporters-inner,
+  .supporter-logos {
+    gap: 28px;
+  }
+}
