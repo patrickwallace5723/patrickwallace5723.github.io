@@ -627,6 +627,7 @@ footer .foot-right p {
 /* Fallback color states until images are placed */
 .img-patrick { background-image: url('../images/patrick.png'); background-color: #eee; }
 .img-anthony { background-image: url('../images/anthony.png'); background-color: #eee; }
+.img-john { background-image: url('../images/john.jpg'); background-color: #eee; }
 
 .team-info h3 {
   font-size: 20px;
@@ -1096,43 +1097,6 @@ footer .foot-right p {
   max-width: 820px;
 }
 
-/* Home: coal ash owners section */
-.ash-owners {
-  padding: 0 48px 20px;
-  max-width: 1240px;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.ash-owners-box {
-  background: var(--chartreuse);
-  border-radius: 25px;
-  padding: 50px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-}
-
-.ash-owners-text {
-  max-width: 720px;
-}
-
-.ash-owners-text h2 {
-  font-size: 36px;
-  font-weight: 300;
-  line-height: 1.15;
-  color: var(--everglade);
-  letter-spacing: -0.72px;
-  margin-bottom: 14px;
-}
-
-.ash-owners-text p {
-  font-size: 17px;
-  line-height: 1.55;
-  color: var(--corduroy);
-}
-
 .btn-dark {
   background: var(--everglade);
   color: var(--white);
@@ -1140,16 +1104,82 @@ footer .foot-right p {
   flex-shrink: 0;
 }
 
+/* Home: paired CTA cards */
+.cta-pair {
+  padding: 0 48px 80px;
+  max-width: 1240px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.cta-card {
+  border-radius: 25px;
+  padding: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cta-card h2 {
+  font-size: 38px;
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: -0.76px;
+  margin-bottom: 12px;
+}
+
+.cta-card p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+  flex-grow: 1;
+}
+
+.cta-card-light {
+  background: var(--chartreuse);
+}
+
+.cta-card-light h2 { color: var(--everglade); }
+.cta-card-light p { color: var(--corduroy); }
+
+.cta-card-dark {
+  background: var(--everglade);
+}
+
+.cta-card-dark h2 { color: var(--white); }
+.cta-card-dark p { color: var(--chartreuse); }
+
+.cta-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.btn-link {
+  color: var(--chartreuse);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+}
+
+.btn-link:hover {
+  border-color: var(--chartreuse);
+}
+
 @media (max-width: 768px) {
-  .ash-owners {
-    padding: 0 24px 10px;
+  .cta-pair {
+    grid-template-columns: 1fr;
+    padding: 0 24px 40px;
   }
-  .ash-owners-box {
-    flex-direction: column;
-    align-items: flex-start;
+  .cta-card {
     padding: 32px 24px;
   }
-  .ash-owners-text h2 {
-    font-size: 28px;
+  .cta-card h2 {
+    font-size: 30px;
   }
 }
