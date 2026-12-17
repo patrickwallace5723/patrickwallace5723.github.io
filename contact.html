@@ -57,8 +57,9 @@
             <label for="inquiry">Inquiry type</label>
             <select id="inquiry" name="inquiry" class="form-ctrl" required>
               <option value="" disabled selected>Select one</option>
-              <option>Sample request</option>
+              <option>Product sample request</option>
               <option>Offtake</option>
+              <option>Coal ash sample</option>
               <option>Coal ash feedstock partnership</option>
               <option>Other</option>
             </select>
@@ -100,9 +101,9 @@
   </footer>
 
   <script>
-    if (new URLSearchParams(location.search).get('inquiry') === 'sample') {
-      document.getElementById('inquiry').value = 'Sample request';
-    }
+    var q = new URLSearchParams(location.search).get('inquiry');
+    var map = { sample: 'Product sample request', ash: 'Coal ash sample' };
+    if (map[q]) document.getElementById('inquiry').value = map[q];
   </script>
 </body>
 </html>
