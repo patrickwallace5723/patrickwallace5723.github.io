@@ -1207,53 +1207,36 @@ footer .foot-right p {
   max-width: 640px;
 }
 
-/* Supported by band */
+/* Supported by (About page) */
 .supporters {
-  border-top: 1px solid var(--gray-nurse);
-  background: #F5F8F3;
-  padding: 44px 48px;
+  padding: 20px 48px 0;
+  max-width: 1240px;
+  margin: 0 auto;
   width: 100%;
 }
 
-.supporters-inner {
-  max-width: 1240px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  gap: 56px;
-  flex-wrap: wrap;
-}
-
-.supporters-inner .panel-tag {
-  margin-bottom: 0;
+.supporters .panel-tag {
+  margin-bottom: 20px;
 }
 
 .supporter-logos {
   display: flex;
   align-items: center;
-  gap: 64px;
+  gap: 72px;
   flex-wrap: wrap;
+  padding: 28px 0;
+  border-top: 1px solid var(--gray-nurse);
+  border-bottom: 1px solid var(--gray-nurse);
 }
 
 .supporter-logos img {
-  height: 40px;
   width: auto;
-  filter: grayscale(100%);
-  opacity: 0.75;
-  transition: filter 0.2s, opacity 0.2s;
+  display: block;
+  mix-blend-mode: multiply;
 }
 
-.supporter-logos img:hover {
-  filter: none;
-  opacity: 1;
-}
-
-.supporter-wordmark {
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: -0.5px;
-  color: var(--mantle);
-}
+.logo-engine { height: 54px; }
+.logo-mc { height: 78px; }
 
 @media (max-width: 768px) {
   .partner-intro {
@@ -1263,10 +1246,11 @@ footer .foot-right p {
     font-size: 34px;
   }
   .supporters {
-    padding: 32px 24px;
+    padding: 10px 24px 0;
   }
-  .supporters-inner,
   .supporter-logos {
-    gap: 28px;
+    gap: 40px;
   }
+  .logo-engine { height: 34px; }
+  .logo-mc { height: 50px; }
 }
