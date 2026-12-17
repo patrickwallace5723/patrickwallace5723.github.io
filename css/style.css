@@ -1089,13 +1089,6 @@ footer .foot-right p {
 }
 
 
-.product-note {
-  margin-top: 20px;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--mantle);
-  max-width: 820px;
-}
 
 .btn-dark {
   background: var(--everglade);
